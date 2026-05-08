@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Milestone Moments</title>
+  <meta name="description" content="Privacy Policy for Milestone Moments — GDPR, CCPA, COPPA, and data practices.">
+  <style>
+    :root {
+      --bg: #f8f9fc;
+      --surface: #fff;
+      --text: #1b1f2e;
+      --muted: #4b5569;
+      --accent: #3d54e8;
+      --border: #e2e6ef;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap { max-width: 48rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      margin: 0 -1.25rem 1.75rem;
+      padding: 1rem 1.25rem;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; font-weight: 700; }
+    .meta { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    nav { margin-top: 0.75rem; font-size: 0.9rem; }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1rem;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    article.legal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.35rem 2rem;
+    }
+    article.legal h2 {
+      margin: 2rem 0 0.65rem;
+      font-size: 1.15rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+    article.legal > h2:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    article.legal h3 {
+      margin: 1.25rem 0 0.45rem;
+      font-size: 1.02rem;
+    }
+    article.legal p { margin: 0.65rem 0; color: var(--text); }
+    article.legal ul { margin: 0.55rem 0; padding-left: 1.25rem; color: var(--muted); }
+    article.legal li { margin: 0.35rem 0; }
+    article.legal strong { color: var(--text); }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 2rem 0;
+    }
+    .policy-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin: 1rem 0;
+    }
+    .policy-table th,
+    .policy-table td {
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .policy-table thead th {
+      background: #eef1f9;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Milestone Moments, Inc.</strong><br>Last updated: May 6, 2026</p>
+      <nav aria-label="Site">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <article class="legal">
+      <h2>1. Introduction</h2>
+      <p>Milestone Moments, Inc. ("Milestone Moments," "we," "us," or "our") operates the Milestone Moments mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information and the information of the children whose profiles you create within the App.</p>
+      <p>By creating an account, you acknowledge that you have read and agree to this Privacy Policy. If you do not agree, please do not use the App.</p>
+
+      <h2>2. Who This Policy Applies To</h2>
+      <p>The App is intended for use by <strong>adults who are parents or legal guardians</strong> of the children whose profiles are created within the App. We do not permit children under the age of 13 to create accounts. All child-related data is entered and managed exclusively by the adult account holder.</p>
+
+      <h2>3. Information We Collect</h2>
+
+      <h3>3.1 Account Information</h3>
+      <ul>
+        <li><strong>Email address</strong> — used for login, account recovery, and service communications.</li>
+        <li><strong>Display name</strong> — the name associated with your account profile.</li>
+        <li><strong>Authentication credentials</strong> — password (stored as a bcrypt hash; we never store plaintext passwords) or a third-party authentication token (e.g., Sign in with Apple via Firebase).</li>
+      </ul>
+
+      <h3>3.2 Child Profile Data</h3>
+      <p>Child profiles are created and managed entirely by you, the adult account holder. We collect only the data you choose to enter:</p>
+      <ul>
+        <li>Child's first name (required)</li>
+        <li>Date of birth (required, used to calculate age and milestone recommendations)</li>
+        <li>Gender (optional)</li>
+        <li>Birth weight and height (optional)</li>
+        <li>Due date for premature births (optional)</li>
+        <li>Profile photo (optional, stored as user-uploaded media)</li>
+      </ul>
+
+      <h3>3.3 Growth and Health Data</h3>
+      <ul>
+        <li>Growth measurements (weight, height, head circumference) entered by you</li>
+        <li>Medical documents that you choose to upload (stored as encrypted files; we do not read or process these documents)</li>
+        <li>Appointment records entered by you</li>
+      </ul>
+
+      <h3>3.4 Photos, Videos, and Audio</h3>
+      <p>Photos, videos, and audio clips that you upload or record within the App, associated with specific milestones or timeline events.</p>
+
+      <h3>3.5 Device and Technical Information</h3>
+      <ul>
+        <li><strong>Device identifiers</strong> — device type, operating system version, and app version, used for crash reporting and compatibility diagnostics.</li>
+        <li><strong>Push notification token</strong> — used to send you reminders and milestone prompts that you configure.</li>
+        <li><strong>IP address</strong> — collected during authentication and certain API requests for security and fraud prevention; retained in audit logs for up to 2 years.</li>
+      </ul>
+
+      <h3>3.6 Usage Analytics</h3>
+      <p>Aggregate, anonymized usage data (e.g., which features are used most frequently). We do not perform behavioral profiling or use this data for advertising. Analytics events are anonymized after 12 months.</p>
+
+      <h3>3.7 Order and Shipping Information</h3>
+      <p>If you order a printed product (memory book, print, calendar), we collect your <strong>shipping address</strong> solely for order fulfillment. Shipping address is shared with our print fulfillment partners (Lulu xPress or Prodigi) only for the purpose of delivering your order. Shipping address is not linked to child PII in any records we retain beyond the order.</p>
+
+      <h2>4. How We Use Your Information</h2>
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th scope="col">Purpose</th>
+            <th scope="col">Data Used</th>
+            <th scope="col">Legal Basis (GDPR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account creation and authentication</td>
+            <td>Email, password hash, auth tokens</td>
+            <td>Contract performance</td>
+          </tr>
+          <tr>
+            <td>App functionality (displaying profiles, timeline, media)</td>
+            <td>All profile and media data</td>
+            <td>Contract performance</td>
+          </tr>
+          <tr>
+            <td>Push notifications (reminders, milestone prompts)</td>
+            <td>Push token, child birthdate</td>
+            <td>Contract performance</td>
+          </tr>
+          <tr>
+            <td>Subscription management (App Store billing)</td>
+            <td>Account identifier (no payment card data — handled entirely by Apple)</td>
+            <td>Contract performance</td>
+          </tr>
+          <tr>
+            <td>Print order fulfillment</td>
+            <td>Shipping address, product selection</td>
+            <td>Contract performance</td>
+          </tr>
+          <tr>
+            <td>Security, fraud prevention, audit</td>
+            <td>IP address, audit logs</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Service improvements</td>
+            <td>Anonymized analytics</td>
+            <td>Legitimate interest</td>
+          </tr>
+          <tr>
+            <td>Legal compliance</td>
+            <td>Audit logs, order records</td>
+            <td>Legal obligation</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>We do <strong>not</strong> use your data or your children's data for behavioral advertising, profiling, or sale to third parties.</p>
+
+      <h2>5. Children's Privacy (COPPA Compliance)</h2>
+      <p>Milestone Moments is designed for parents and legal guardians to document their children's lives. We comply with the Children's Online Privacy Protection Act (COPPA).</p>
+      <ul>
+        <li><strong>Account holders must be 18 or older.</strong> Children under 13 do not create accounts and are not subject to direct data collection by the App.</li>
+        <li><strong>Parent controls all child data.</strong> All information about a child is entered and managed exclusively by the adult account holder. Children do not interact with the App.</li>
+        <li><strong>No behavioral advertising to children.</strong> We do not display targeted advertising of any kind. Child profile data is never used for advertising purposes.</li>
+        <li><strong>No sharing of child PII with third parties for marketing.</strong> Child data is not shared with any third party for marketing, analytics profiling, or any purpose other than core App functionality as described in Section 4.</li>
+        <li><strong>Data minimization.</strong> We collect only the information you choose to enter. Fields for gender, weight, and height are optional.</li>
+        <li><strong>Parental access and deletion.</strong> You may access all child profile data through the App at any time, and you may delete all data by deleting your account (see Section 11).</li>
+      </ul>
+
+      <h2>6. GDPR — Rights of EEA/UK Residents</h2>
+      <p>If you are located in the European Economic Area (EEA) or United Kingdom, the following applies:</p>
+
+      <h3>6.1 Lawful Basis for Processing</h3>
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th scope="col">Data Category</th>
+            <th scope="col">Lawful Basis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Account information</td><td>Performance of contract (Art. 6(1)(b))</td></tr>
+          <tr><td>Child profile and media data</td><td>Performance of contract (Art. 6(1)(b))</td></tr>
+          <tr><td>Security audit logs</td><td>Legitimate interest (Art. 6(1)(f))</td></tr>
+          <tr><td>Order records (7-year retention)</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
+        </tbody>
+      </table>
+
+      <h3>6.2 Your Rights</h3>
+      <ul>
+        <li><strong>Right to access</strong> — You may request a copy of all personal data we hold about you and your children's profiles. Submit a request to privacy@milestonemoments.com.</li>
+        <li><strong>Right to erasure ("right to be forgotten")</strong> — You may delete your account at any time within the App (Profile → Settings → Delete Account). All personal data is deleted within 30 days; backups are purged within 90 days.</li>
+        <li><strong>Right to data portability</strong> — You may request a machine-readable export of your account and profile data. In-app export is planned for Phase 3; until then, submit a request to privacy@milestonemoments.com and we will provide a JSON export within 30 days.</li>
+        <li><strong>Right to rectification</strong> — You may update your account information and child profile data within the App at any time.</li>
+        <li><strong>Right to restrict processing</strong> — You may request restriction of processing in circumstances where accuracy is contested or processing is unlawful.</li>
+        <li><strong>Right to object</strong> — You may object to processing based on legitimate interest (e.g., security audit logging). Note that this may affect your ability to use certain App features.</li>
+        <li><strong>No automated decision-making</strong> — We do not make any automated decisions with legal or similarly significant effects based on your personal data.</li>
+      </ul>
+
+      <h3>6.3 International Data Transfers</h3>
+      <p>Milestone Moments is operated from the United States. Your data is stored on servers in the United States (AWS us-east-1 region). Transfers of personal data from the EEA/UK to the United States are conducted under Standard Contractual Clauses (SCCs) approved by the European Commission, pursuant to GDPR Article 46(2)(c). You may request a copy of the applicable SCCs by contacting privacy@milestonemoments.com.</p>
+
+      <h3>6.4 Data Retention</h3>
+      <p>See Section 10 below and the full Data Retention Policy (docs/legal/DATA_RETENTION_POLICY.md).</p>
+
+      <h2>7. CCPA — Rights of California Residents</h2>
+      <p>If you are a California resident, the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA) provide the following rights:</p>
+
+      <h3>7.1 Categories of Personal Information Collected</h3>
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Examples</th>
+            <th scope="col">Collected</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Identifiers</td><td>Email, account ID, device ID</td><td>Yes</td></tr>
+          <tr><td>Personal records</td><td>Name, address (shipping orders only)</td><td>Yes</td></tr>
+          <tr><td>Protected classifications</td><td>Child's gender (optional, not used for discrimination)</td><td>Optional</td></tr>
+          <tr><td>Internet/network activity</td><td>App usage analytics (anonymized)</td><td>Yes</td></tr>
+          <tr><td>Geolocation</td><td>Not collected</td><td>No</td></tr>
+          <tr><td>Sensitive personal information</td><td>Passwords (hashed), health data (user-uploaded)</td><td>Yes</td></tr>
+          <tr><td>Inferences/profiles</td><td>None created</td><td>No</td></tr>
+        </tbody>
+      </table>
+
+      <h3>7.2 Your Rights</h3>
+      <ul>
+        <li><strong>Right to know</strong> — You have the right to know what categories and specific pieces of personal information we collect and how we use them. This policy serves as that disclosure.</li>
+        <li><strong>Right to delete</strong> — You have the right to request deletion of your personal information. Delete your account in-app or contact privacy@milestonemoments.com.</li>
+        <li><strong>Right to correct</strong> — You have the right to correct inaccurate personal information.</li>
+        <li><strong>Right to opt out of sale or sharing</strong> — <strong>We do not sell or share personal information</strong> for cross-context behavioral advertising. No opt-out is necessary.</li>
+        <li><strong>Right to limit use of sensitive personal information</strong> — We use sensitive information (passwords, health documents) only to provide the App's core functionality.</li>
+        <li><strong>Non-discrimination</strong> — We will not discriminate against you for exercising any CCPA rights.</li>
+      </ul>
+
+      <h2>8. Third-Party Services</h2>
+      <p>We use the following third-party services. Each has been selected for compatibility with our privacy and security standards:</p>
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th scope="col">Service</th>
+            <th scope="col">Provider</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Data Shared</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Firebase Authentication</td><td>Google LLC</td><td>Account authentication (token verification only)</td><td>Email, auth UID for sign-in</td></tr>
+          <tr><td>AWS S3</td><td>Amazon Web Services, Inc.</td><td>Encrypted media and document storage</td><td>Files you upload</td></tr>
+          <tr><td>AWS CloudFront</td><td>Amazon Web Services, Inc.</td><td>Media delivery CDN</td><td>Request metadata</td></tr>
+          <tr><td>Lulu xPress</td><td>Lulu Press, Inc.</td><td>Book and softcover print fulfillment</td><td>Shipping address, product file</td></tr>
+          <tr><td>Prodigi</td><td>Prodigi Group Ltd</td><td>Print, calendar, card fulfillment</td><td>Shipping address, product file</td></tr>
+        </tbody>
+      </table>
+      <p>We do <strong>not</strong> use:</p>
+      <ul>
+        <li>Third-party advertising networks</li>
+        <li>Social media tracking pixels</li>
+        <li>Behavioral analytics services (e.g., Mixpanel, Amplitude with user-level tracking)</li>
+      </ul>
+
+      <h2>9. Data Security</h2>
+      <p>We implement the following safeguards:</p>
+      <ul>
+        <li>All data in transit is encrypted using TLS 1.2+.</li>
+        <li>All data at rest is encrypted using AES-256 (AWS S3 server-side encryption).</li>
+        <li>Passwords are hashed using bcrypt with a cost factor of 12.</li>
+        <li>Refresh tokens are stored as SHA-256 hashes; raw tokens are never persisted.</li>
+        <li>Access to production systems is restricted to authorized personnel only.</li>
+        <li>We maintain security audit logs for 2 years.</li>
+      </ul>
+      <p>No method of electronic storage or transmission is 100% secure. In the event of a data breach affecting your personal information, we will notify you as required by applicable law.</p>
+
+      <h2>10. Data Retention</h2>
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th scope="col">Data Type</th>
+            <th scope="col">Retention Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Account information (email, display name)</td><td>Retained while account is active; deleted within 30 days of account deletion</td></tr>
+          <tr><td>Child profile data</td><td>Same as account</td></tr>
+          <tr><td>Photos, videos, audio</td><td>Same as account; media files purged from storage within 30 days</td></tr>
+          <tr><td>Medical documents</td><td>Same as account; purged within 30 days</td></tr>
+          <tr><td>Backup copies</td><td>Purged within 90 days of account deletion</td></tr>
+          <tr><td>Analytics events</td><td>Anonymized after 12 months; anonymized aggregates retained indefinitely</td></tr>
+          <tr><td>Order records (shipping address, product)</td><td>7 years for tax and legal compliance; no child PII retained</td></tr>
+          <tr><td>Refresh tokens</td><td>Expire after 30 days; purged on expiry or logout</td></tr>
+          <tr><td>Security audit logs</td><td>2 years</td></tr>
+        </tbody>
+      </table>
+
+      <h2>11. Account Deletion</h2>
+      <p>You may delete your account at any time:</p>
+      <ol>
+        <li>Open the App → Profile tab → Settings → Delete Account.</li>
+        <li>Confirm deletion.</li>
+        <li>All data will be soft-deleted immediately and permanently purged within 30 days.</li>
+      </ol>
+      <p>Alternatively, email privacy@milestonemoments.com with subject "Account Deletion Request."</p>
+
+      <h2>12. Push Notifications</h2>
+      <p>We send push notifications only for purposes you control within the App (e.g., milestone reminders, appointment reminders). You may disable push notifications at any time through your device's system settings. This does not affect your ability to use the App.</p>
+
+      <h2>13. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the App or by email at least 14 days before the changes take effect. Your continued use of the App after that date constitutes acceptance of the updated policy. The "Last updated" date at the top of this document reflects the date of the most recent revision.</p>
+
+      <h2>14. Contact</h2>
+      <p>For privacy-related questions, access requests, deletion requests, or to exercise any of your rights:</p>
+      <p><strong>Email:</strong> <a href="mailto:privacy@milestonemoments.com">privacy@milestonemoments.com</a><br>
+      <strong>Company:</strong> Milestone Moments, Inc.</p>
+      <p>We will respond to all requests within 30 days (or as required by applicable law).</p>
+    </article>
+
+    <footer>
+      <p>
+        © Milestone Moments, Inc.
+        · <a href="index.html">Support</a>
+        · <a href="terms.html">Terms</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
